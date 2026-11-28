@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T10:11:06Z",
+ "generated_utc": "2026-11-28T18:49:47Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -1578,6 +1578,16 @@
     "infants": 0
    },
    {
+    "code": "9-5105917658-iji723phvc",
+    "in": "2027-01-24",
+    "out": "2027-01-25",
+    "channel": "booking.com",
+    "guests": 5,
+    "adults": 2,
+    "children": 3,
+    "infants": 0
+   },
+   {
     "code": "0-HM9AK9PYFJ-ihy966734x",
     "in": "2027-01-26",
     "out": "2027-01-28",
@@ -1911,16 +1921,6 @@
    }
   ],
   "505U": [
-   {
-    "code": "0-HMRBSMAHDX-iix8kjp4hm",
-    "in": "2026-11-20",
-    "out": "2026-11-21",
-    "channel": "airbnb",
-    "guests": 5,
-    "adults": 4,
-    "children": 0,
-    "infants": 1
-   },
    {
     "code": "0-HM82YJSS9F-ijb6vkincg",
     "in": "2026-12-01",
