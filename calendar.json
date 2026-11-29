@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T00:27:13Z",
+ "generated_utc": "2026-11-29T08:36:57Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -1219,16 +1219,6 @@
     "guests": 3,
     "adults": 2,
     "children": 1,
-    "infants": 0
-   },
-   {
-    "code": "9-5114132024-iiy986vw45",
-    "in": "2027-02-04",
-    "out": "2027-02-06",
-    "channel": "booking.com",
-    "guests": 4,
-    "adults": 4,
-    "children": 0,
     "infants": 0
    },
    {
@@ -3276,6 +3266,16 @@
     "infants": 0
    },
    {
+    "code": "0-HM2TNZ8ZFQ-ijix0jw5iq",
+    "in": "2027-01-01",
+    "out": "2027-01-02",
+    "channel": "airbnb",
+    "guests": 4,
+    "adults": 4,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HMRF3P95C8-ij7wkj2w7g",
     "in": "2027-01-21",
     "out": "2027-01-24",
@@ -3512,7 +3512,18 @@
     "infants": 0
    }
   ],
-  "A301": [],
+  "A301": [
+   {
+    "code": "9-5356415846-ijiwmpq3pj",
+    "in": "2026-12-29",
+    "out": "2027-01-02",
+    "channel": "booking.com",
+    "guests": 3,
+    "adults": 2,
+    "children": 1,
+    "infants": 0
+   }
+  ],
   "A302": [
    {
     "code": "0-HM42ZXW4Z4-ihje21an27",
@@ -3532,6 +3543,16 @@
     "guests": 3,
     "adults": 3,
     "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "9-6040433102-ijj4583tct",
+    "in": "2027-02-06",
+    "out": "2027-02-07",
+    "channel": "booking.com",
+    "guests": 5,
+    "adults": 2,
+    "children": 3,
     "infants": 0
    }
   ],
