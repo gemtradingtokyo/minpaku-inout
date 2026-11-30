@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T23:58:08Z",
+ "generated_utc": "2026-11-30T07:55:54Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -711,6 +711,16 @@
     "guests": 3,
     "adults": 2,
     "children": 1,
+    "infants": 0
+   },
+   {
+    "code": "9-6745504965-ijk9pg7tai",
+    "in": "2027-02-19",
+    "out": "2027-02-25",
+    "channel": "booking.com",
+    "guests": 2,
+    "adults": 2,
+    "children": 0,
     "infants": 0
    },
    {
