@@ -1,18 +1,8 @@
 {
- "generated_utc": "2026-11-30T07:55:54Z",
+ "generated_utc": "2026-11-30T21:13:23Z",
  "source": "hostex",
  "rooms": {
   "301U": [
-   {
-    "code": "0-HMWTYXYW42-iguxv31aae",
-    "in": "2026-11-20",
-    "out": "2026-11-23",
-    "channel": "airbnb",
-    "guests": 2,
-    "adults": 2,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMS3CNERMM-iiv3bynz6r",
     "in": "2026-12-08",
@@ -246,16 +236,6 @@
   ],
   "302U": [
    {
-    "code": "9-6298759204-ij59yrkoh4",
-    "in": "2026-11-18",
-    "out": "2026-11-23",
-    "channel": "booking.com",
-    "guests": 1,
-    "adults": 1,
-    "children": 0,
-    "infants": 0
-   },
-   {
     "code": "0-HMJ3ED3CJB-ihqq7m6e0w",
     "in": "2026-12-20",
     "out": "2026-12-22",
@@ -373,6 +353,16 @@
     "guests": 2,
     "adults": 2,
     "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "9-6596137764-ijkmst9bpb",
+    "in": "2027-02-26",
+    "out": "2027-02-28",
+    "channel": "booking.com",
+    "guests": 3,
+    "adults": 2,
+    "children": 1,
     "infants": 0
    },
    {
@@ -846,16 +836,6 @@
     "infants": 0
    },
    {
-    "code": "9-6043377348-iiqq501ogr",
-    "in": "2027-02-05",
-    "out": "2027-02-06",
-    "channel": "booking.com",
-    "guests": 3,
-    "adults": 2,
-    "children": 1,
-    "infants": 0
-   },
-   {
     "code": "0-HM9ZACNAF2-iguy1423yk",
     "in": "2027-02-06",
     "out": "2027-02-08",
@@ -890,6 +870,16 @@
     "in": "2027-02-16",
     "out": "2027-02-20",
     "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "9-5635302038-ijktqhz39c",
+    "in": "2027-02-22",
+    "out": "2027-02-24",
+    "channel": "booking.com",
     "guests": 3,
     "adults": 3,
     "children": 0,
@@ -1807,6 +1797,16 @@
     "guests": 4,
     "adults": 4,
     "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "0-HM8S9N8849-ijka7yubet",
+    "in": "2027-01-16",
+    "out": "2027-01-18",
+    "channel": "airbnb",
+    "guests": 4,
+    "adults": 2,
+    "children": 2,
     "infants": 0
    },
    {
@@ -2822,16 +2822,6 @@
   ],
   "702U": [
    {
-    "code": "9-5175171325-ij7e953gm0",
-    "in": "2026-11-22",
-    "out": "2026-11-23",
-    "channel": "booking.com",
-    "guests": 4,
-    "adults": 4,
-    "children": 0,
-    "infants": 0
-   },
-   {
     "code": "0-HM8KQBA2NW-ii5axch471",
     "in": "2026-12-11",
     "out": "2026-12-14",
@@ -3420,6 +3410,16 @@
   ],
   "A203": [
    {
+    "code": "0-HMTWYQWBZZ-ijkmthq5uo",
+    "in": "2026-12-24",
+    "out": "2026-12-26",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 2,
+    "children": 1,
+    "infants": 0
+   },
+   {
     "code": "9-6160522308-iifrhhr2ot",
     "in": "2026-12-29",
     "out": "2027-01-01",
@@ -3725,7 +3725,14 @@
  "airbnb_check": {
   "checked": true,
   "rooms_ok": 29,
-  "mismatches": [],
+  "mismatches": [
+   {
+    "room": "602U",
+    "in": "2027-01-12",
+    "out": "2027-01-13",
+    "kind": "missing_in_hostex"
+   }
+  ],
   "errors": []
  }
 }
