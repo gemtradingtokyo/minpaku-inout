@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T07:46:02Z",
+ "generated_utc": "2026-12-04T16:52:14Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -518,6 +518,16 @@
     "infants": 0
    },
    {
+    "code": "0-HMB43CTZYB-iguy0ogd8w",
+    "in": "2027-02-05",
+    "out": "2027-02-06",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HMPAPHNHCA-ii27c8ttua",
     "in": "2027-02-06",
     "out": "2027-02-08",
@@ -565,6 +575,16 @@
     "guests": 3,
     "adults": 2,
     "children": 1,
+    "infants": 0
+   },
+   {
+    "code": "0-HMTYZCZXNH-ijp697cpuq",
+    "in": "2027-02-15",
+    "out": "2027-02-20",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
     "infants": 0
    },
    {
@@ -863,6 +883,16 @@
     "guests": 2,
     "adults": 2,
     "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "9-6043377348-iiqq501ogr",
+    "in": "2027-02-05",
+    "out": "2027-02-06",
+    "channel": "booking.com",
+    "guests": 3,
+    "adults": 2,
+    "children": 1,
     "infants": 0
    },
    {
@@ -1282,6 +1312,16 @@
     "infants": 0
    },
    {
+    "code": "9-6083147105-ijowvxlcea",
+    "in": "2027-01-25",
+    "out": "2027-01-30",
+    "channel": "booking.com",
+    "guests": 4,
+    "adults": 4,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HM2H2JYDHW-ijh4h50hyg",
     "in": "2027-01-31",
     "out": "2027-02-03",
@@ -1430,6 +1470,16 @@
     "channel": "airbnb",
     "guests": 2,
     "adults": 2,
+    "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "0-HM4SQH225W-ijp2ll7oko",
+    "in": "2027-02-15",
+    "out": "2027-02-17",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
     "children": 0,
     "infants": 0
    },
@@ -3865,14 +3915,7 @@
  "airbnb_check": {
   "checked": true,
   "rooms_ok": 29,
-  "mismatches": [
-   {
-    "room": "303U",
-    "in": "2027-02-05",
-    "out": "2027-02-06",
-    "kind": "missing_in_hostex"
-   }
-  ],
+  "mismatches": [],
   "errors": []
  }
 }
