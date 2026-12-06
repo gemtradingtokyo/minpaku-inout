@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T23:09:12Z",
+ "generated_utc": "2026-12-06T07:14:21Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -521,16 +521,6 @@
     "code": "0-HMB43CTZYB-iguy0ogd8w",
     "in": "2027-02-05",
     "out": "2027-02-06",
-    "channel": "airbnb",
-    "guests": 3,
-    "adults": 3,
-    "children": 0,
-    "infants": 0
-   },
-   {
-    "code": "0-HMPAPHNHCA-ii27c8ttua",
-    "in": "2027-02-06",
-    "out": "2027-02-08",
     "channel": "airbnb",
     "guests": 3,
     "adults": 3,
@@ -3804,6 +3794,26 @@
     "adults": 4,
     "children": 0,
     "infants": 0
+   },
+   {
+    "code": "9-6040433102-ijj4583tct",
+    "in": "2027-02-06",
+    "out": "2027-02-07",
+    "channel": "booking.com",
+    "guests": 5,
+    "adults": 2,
+    "children": 3,
+    "infants": 0
+   },
+   {
+    "code": "0-HMSW2DECKR-ijqthjxlza",
+    "in": "2027-02-09",
+    "out": "2027-02-14",
+    "channel": "airbnb",
+    "guests": 2,
+    "adults": 2,
+    "children": 0,
+    "infants": 0
    }
   ],
   "A303": [
@@ -3925,7 +3935,14 @@
  "airbnb_check": {
   "checked": true,
   "rooms_ok": 29,
-  "mismatches": [],
+  "mismatches": [
+   {
+    "room": "303U",
+    "in": "2027-02-06",
+    "out": "2027-02-08",
+    "kind": "missing_in_hostex"
+   }
+  ],
   "errors": []
  }
 }
