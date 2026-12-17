@@ -50,6 +50,7 @@ TIMEOUT = 30
 PAGE = 100
 PAST_DAYS = 7
 FUTURE_DAYS = 170
+CHUNK_DAYS = 15
 
 
 def api_get(path, params):
@@ -82,14 +83,83 @@ def api_get(path, params):
 
 
 def paged(path, key, params):
+    # 短いページが来ても止めない。サーバが途中のページを少なく返したときに
+    # 残りを無言で捨てることになるため。
     offset = 0
-    while True:
+    while offset <= 5000:
         data = api_get(path, {**params, "offset": offset, "limit": PAGE})
         items = data.get(key) or []
         yield from items
-        if len(items) < PAGE:
+        if not items:
             return
         offset += PAGE
+
+
+def chunked_reservations(params, start, end, warnings):
+    """チェックアウト期間を CHUNK_DAYS 日ずつに割って取る。
+
+    Hostex の /reservations は offset でページ送りすると並びが安定せず、
+    同じ予約を2回返す一方で別の予約を1件も返さない。落ちる予約は limit の
+    値で変わるだけで、どの値でも落ちる（limit の上限は100）。offset を使わず、
+    1回のリクエストで取り切れる大きさに期間を割れば、ページの境目が無くなる。
+    """
+    items = []
+    cur = start
+    while cur <= end:
+        chunk_end = min(cur + datetime.timedelta(days=CHUNK_DAYS - 1), end)
+        data = api_get(
+            "/reservations",
+            {
+                **params,
+                "start_check_out_date": cur.isoformat(),
+                "end_check_out_date": chunk_end.isoformat(),
+                "offset": 0,
+                "limit": PAGE,
+            },
+        )
+        got = data.get("reservations") or []
+        # 1回で取り切れていない＝刻みが粗すぎる。黙って減らさず知らせる。
+        if len(got) >= PAGE:
+            warnings.append(
+                f"予約取得: {cur}〜{chunk_end} が{PAGE}件に達しました。CHUNK_DAYS を小さくしてください"
+            )
+        items.extend(got)
+        cur = chunk_end + datetime.timedelta(days=1)
+    return items
+
+
+def _res_key(r):
+    # 部屋ごとに分けて数える。コードだけで重複除去すると、1予約で複数部屋を
+    # 取る予約（stay_code が共通）の2部屋目以降が消える。
+    return (r.get("property_id"), r.get("stay_code") or r.get("reservation_code"))
+
+
+def fetch_reservations(params, start, end, warnings):
+    """期間分割ぶんと従来のページ送りぶんを足し合わせる。片方が落としたぶんを他方が拾う。"""
+    chunked = chunked_reservations(params, start, end, warnings)
+    by_offset = list(
+        paged(
+            "/reservations",
+            "reservations",
+            {
+                **params,
+                "start_check_out_date": start.isoformat(),
+                "end_check_out_date": end.isoformat(),
+            },
+        )
+    )
+    merged = {}
+    for r in chunked + by_offset:
+        if r.get("stay_code") or r.get("reservation_code"):
+            merged.setdefault(_res_key(r), r)
+    uniq_c = len({_res_key(r) for r in chunked})
+    uniq_p = len({_res_key(r) for r in by_offset})
+    if uniq_c != len(merged) or uniq_p != len(merged):
+        warnings.append(
+            f"予約取得が不一致: 期間分割={uniq_c}件 ページ送り={uniq_p}件 "
+            f"採用={len(merged)}件（取りこぼしを補いました）"
+        )
+    return list(merged.values())
 
 
 def load_rooms():
@@ -226,12 +296,9 @@ def main():
         sys.exit(1)
 
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
-    params = {
-        "status": "accepted",
-        "start_check_out_date": (today - datetime.timedelta(days=PAST_DAYS)).isoformat(),
-        "end_check_out_date": (today + datetime.timedelta(days=FUTURE_DAYS)).isoformat(),
-        "order_by": "check_in_date",
-    }
+    params = {"status": "accepted", "order_by": "check_in_date"}
+    win_start = today - datetime.timedelta(days=PAST_DAYS)
+    win_end = today + datetime.timedelta(days=FUTURE_DAYS)
 
     result = {
         "generated_utc": datetime.datetime.now(datetime.timezone.utc)
@@ -244,7 +311,7 @@ def main():
     }
 
     try:
-        reservations = list(paged("/reservations", "reservations", params))
+        reservations = fetch_reservations(params, win_start, win_end, result["errors"])
     except Exception as ex:  # noqa: BLE001 - keep the previous calendar.json on any API failure
         print(f"ERROR: Hostex reservations fetch failed: {type(ex).__name__}: {ex}", file=sys.stderr)
         sys.exit(1)
@@ -254,9 +321,9 @@ def main():
         if r.get("status") != "accepted":
             continue
         key = r.get("stay_code") or r.get("reservation_code")
-        if key in seen:
+        if _res_key(r) in seen:
             continue
-        seen.add(key)
+        seen.add(_res_key(r))
         pid = r.get("property_id")
         room = rooms.get(pid)
         if room is None:
