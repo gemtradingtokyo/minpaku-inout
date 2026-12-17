@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T21:38:34Z",
+ "generated_utc": "2026-12-17T02:13:08Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -1676,6 +1676,16 @@
   ],
   "501U": [
    {
+    "code": "0-HMRZJ3TABQ-ik3ikqw8bd",
+    "in": "2026-12-18",
+    "out": "2026-12-21",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 2,
+    "children": 0,
+    "infants": 1
+   },
+   {
     "code": "0-HMP3M4FD4P-igv1cr3py3",
     "in": "2026-12-27",
     "out": "2026-12-29",
@@ -3070,16 +3080,6 @@
     "infants": 0
    },
    {
-    "code": "0-HMH3N48Q9Y-ihphhr927e",
-    "in": "2027-01-23",
-    "out": "2027-01-25",
-    "channel": "airbnb",
-    "guests": 7,
-    "adults": 7,
-    "children": 0,
-    "infants": 0
-   },
-   {
     "code": "0-HMQC4DH9H2-ij5hbtsl6y",
     "in": "2027-01-25",
     "out": "2027-01-27",
@@ -4256,6 +4256,12 @@
   "checked": true,
   "rooms_ok": 29,
   "mismatches": [
+   {
+    "room": "701U",
+    "in": "2027-01-23",
+    "out": "2027-01-25",
+    "kind": "missing_in_hostex"
+   },
    {
     "room": "502U",
     "in": "2027-02-09",
