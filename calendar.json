@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T07:04:47Z",
+ "generated_utc": "2026-12-23T14:49:11Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -686,16 +686,6 @@
     "channel": "airbnb",
     "guests": 3,
     "adults": 3,
-    "children": 0,
-    "infants": 0
-   },
-   {
-    "code": "0-HMQB5X4555-ik9l8zibqw",
-    "in": "2026-12-23",
-    "out": "2026-12-26",
-    "channel": "airbnb",
-    "guests": 2,
-    "adults": 2,
     "children": 0,
     "infants": 0
    },
@@ -3682,6 +3672,16 @@
     "channel": "airbnb",
     "guests": 4,
     "adults": 4,
+    "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "0-HMQB5X4555-ik9l8zibqw",
+    "in": "2026-12-23",
+    "out": "2026-12-26",
+    "channel": "airbnb",
+    "guests": 2,
+    "adults": 2,
     "children": 0,
     "infants": 0
    },
