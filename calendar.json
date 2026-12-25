@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T02:23:53Z",
+ "generated_utc": "2026-12-25T10:14:23Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -4198,6 +4198,16 @@
     "infants": 0
    },
    {
+    "code": "0-HMN8APZCPW-ikd1cjpms5",
+    "in": "2027-01-18",
+    "out": "2027-01-21",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HMPXRT8JET-iizdhkmtcy",
     "in": "2027-01-24",
     "out": "2027-01-27",
@@ -4342,7 +4352,7 @@
   ]
  },
  "errors": [
-  "予約取得が不一致: 期間分割=428件 ページ送り=425件 採用=428件（取りこぼしを補いました）"
+  "予約取得が不一致: 期間分割=429件 ページ送り=426件 採用=429件（取りこぼしを補いました）"
  ],
  "airbnb_check": {
   "checked": true,
