@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T09:42:52Z",
+ "generated_utc": "2026-12-26T16:14:21Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -2546,16 +2546,6 @@
   ],
   "602U": [
    {
-    "code": "0-HM4CWSK4MY-ihahvho8j5",
-    "in": "2026-12-17",
-    "out": "2026-12-19",
-    "channel": "airbnb",
-    "guests": 2,
-    "adults": 2,
-    "children": 0,
-    "infants": 0
-   },
-   {
     "code": "0-HMZPC8B3AT-ihx2gjdov2",
     "in": "2026-12-25",
     "out": "2026-12-27",
@@ -2817,16 +2807,6 @@
    }
   ],
   "605U": [
-   {
-    "code": "0-HMQZRPK35P-ii0q1w288c",
-    "in": "2026-12-15",
-    "out": "2026-12-19",
-    "channel": "airbnb",
-    "guests": 4,
-    "adults": 4,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMMHHDDBY8-igv1dx7qme",
     "in": "2026-12-26",
@@ -3374,16 +3354,6 @@
   ],
   "705U": [
    {
-    "code": "0-HMZMBJF5AQ-igv1ei1jbz",
-    "in": "2026-12-18",
-    "out": "2026-12-19",
-    "channel": "airbnb",
-    "guests": 5,
-    "adults": 5,
-    "children": 0,
-    "infants": 0
-   },
-   {
     "code": "0-HM5QAT9M9D-igv1ei4wj2",
     "in": "2026-12-20",
     "out": "2026-12-23",
@@ -3692,6 +3662,16 @@
     "channel": "airbnb",
     "guests": 4,
     "adults": 4,
+    "children": 0,
+    "infants": 0
+   },
+   {
+    "code": "0-HMWFH84AXD-ikeimg22vs",
+    "in": "2027-02-02",
+    "out": "2027-02-04",
+    "channel": "airbnb",
+    "guests": 1,
+    "adults": 1,
     "children": 0,
     "infants": 0
    },
@@ -4312,18 +4292,12 @@
   ]
  },
  "errors": [
-  "予約取得が不一致: 期間分割=425件 ページ送り=422件 採用=425件（取りこぼしを補いました）"
+  "予約取得が不一致: 期間分割=423件 ページ送り=419件 採用=423件（取りこぼしを補いました）"
  ],
  "airbnb_check": {
   "checked": true,
   "rooms_ok": 29,
   "mismatches": [
-   {
-    "room": "A201",
-    "in": "2027-02-02",
-    "out": "2027-02-04",
-    "kind": "missing_in_hostex"
-   },
    {
     "room": "301U",
     "in": "2027-06-14",
