@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T08:07:02Z",
+ "generated_utc": "2026-12-29T17:06:00Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -255,16 +255,6 @@
    }
   ],
   "302U": [
-   {
-    "code": "0-HMJ3ED3CJB-ihqq7m6e0w",
-    "in": "2026-12-20",
-    "out": "2026-12-22",
-    "channel": "airbnb",
-    "guests": 2,
-    "adults": 2,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMPBBD3WB5-igvbgg0t08",
     "in": "2026-12-22",
@@ -1768,16 +1758,6 @@
   ],
   "502U": [
    {
-    "code": "9-5401550481-ij36x7ykop",
-    "in": "2026-12-20",
-    "out": "2026-12-22",
-    "channel": "booking.com",
-    "guests": 5,
-    "adults": 4,
-    "children": 1,
-    "infants": 0
-   },
-   {
     "code": "0-HM2FR2XC3W-ihyaim6r0o",
     "in": "2026-12-27",
     "out": "2026-12-30",
@@ -1815,6 +1795,16 @@
     "guests": 5,
     "adults": 2,
     "children": 3,
+    "infants": 0
+   },
+   {
+    "code": "9-5280070858-iki1008954",
+    "in": "2027-01-08",
+    "out": "2027-01-09",
+    "channel": "booking.com",
+    "guests": 4,
+    "adults": 4,
+    "children": 0,
     "infants": 0
    },
    {
@@ -4148,6 +4138,16 @@
     "infants": 0
    },
    {
+    "code": "0-HMQQSYCY9J-ikhu9yhz4v",
+    "in": "2027-01-22",
+    "out": "2027-01-24",
+    "channel": "airbnb",
+    "guests": 2,
+    "adults": 2,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HMPXRT8JET-iizdhkmtcy",
     "in": "2027-01-24",
     "out": "2027-01-27",
@@ -4270,6 +4270,16 @@
     "infants": 0
    },
    {
+    "code": "0-HM53E3T54B-iki15lzbhw",
+    "in": "2027-02-01",
+    "out": "2027-02-03",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
+    "infants": 0
+   },
+   {
     "code": "0-HMEDKE544X-ihzfsp248x",
     "in": "2027-02-06",
     "out": "2027-02-08",
@@ -4292,8 +4302,7 @@
   ]
  },
  "errors": [
-  "予約取得: 2027-01-21〜2027-02-04 が100件に達しました。CHUNK_DAYS を小さくしてください",
-  "予約取得が不一致: 期間分割=420件 ページ送り=420件 採用=423件（取りこぼしを補いました）"
+  "予約取得が不一致: 期間分割=424件 ページ送り=421件 採用=424件（取りこぼしを補いました）"
  ],
  "airbnb_check": {
   "checked": true,
