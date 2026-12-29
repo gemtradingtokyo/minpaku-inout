@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T16:17:34Z",
+ "generated_utc": "2026-12-29T00:57:46Z",
  "source": "hostex",
  "rooms": {
   "301U": [
@@ -3746,6 +3746,16 @@
     "adults": 3,
     "children": 0,
     "infants": 0
+   },
+   {
+    "code": "0-HMX8XD2559-ikgesgjysf",
+    "in": "2027-02-20",
+    "out": "2027-02-22",
+    "channel": "airbnb",
+    "guests": 3,
+    "adults": 3,
+    "children": 0,
+    "infants": 0
    }
   ],
   "A203": [
@@ -4293,19 +4303,12 @@
  },
  "errors": [
   "予約取得: 2027-01-21〜2027-02-04 が100件に達しました。CHUNK_DAYS を小さくしてください",
-  "予約取得が不一致: 期間分割=420件 ページ送り=422件 採用=423件（取りこぼしを補いました）"
+  "予約取得が不一致: 期間分割=421件 ページ送り=421件 採用=424件（取りこぼしを補いました）"
  ],
  "airbnb_check": {
   "checked": true,
   "rooms_ok": 29,
-  "mismatches": [
-   {
-    "room": "A202",
-    "in": "2027-02-20",
-    "out": "2027-02-22",
-    "kind": "missing_in_hostex"
-   }
-  ],
+  "mismatches": [],
   "errors": []
  }
 }
