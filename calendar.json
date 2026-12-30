@@ -1,18 +1,8 @@
 {
- "generated_utc": "2026-12-30T14:02:50Z",
+ "generated_utc": "2026-12-30T23:22:05Z",
  "source": "hostex",
  "rooms": {
   "301U": [
-   {
-    "code": "0-HMFBXABEW3-ijhpikneid",
-    "in": "2026-12-22",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 3,
-    "adults": 3,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMHZZ3C5DA-iihax6t8fz",
     "in": "2026-12-24",
@@ -255,16 +245,6 @@
    }
   ],
   "302U": [
-   {
-    "code": "0-HMPBBD3WB5-igvbgg0t08",
-    "in": "2026-12-22",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 2,
-    "adults": 2,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMMYZM89XT-iguxwobitn",
     "in": "2026-12-23",
@@ -825,16 +805,6 @@
    }
   ],
   "308U": [
-   {
-    "code": "0-HMZKN2SFKD-iguxwo91fd",
-    "in": "2026-12-16",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 1,
-    "adults": 1,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMFBD54XFB-ijv8etbzep",
     "in": "2026-12-25",
@@ -1822,8 +1792,8 @@
     "in": "2027-01-08",
     "out": "2027-01-09",
     "channel": "booking.com",
-    "guests": 4,
-    "adults": 4,
+    "guests": 5,
+    "adults": 5,
     "children": 0,
     "infants": 0
    },
@@ -2930,16 +2900,6 @@
   ],
   "701U": [
    {
-    "code": "0-HM2C3JFAC9-igv1e5smtf",
-    "in": "2026-12-21",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 4,
-    "adults": 3,
-    "children": 1,
-    "infants": 0
-   },
-   {
     "code": "0-HMX43Z5YKM-ija6zd5kpj",
     "in": "2026-12-23",
     "out": "2026-12-24",
@@ -3142,16 +3102,6 @@
   ],
   "702U": [
    {
-    "code": "0-HM3W3QRTQQ-ihcuax3ndc",
-    "in": "2026-12-20",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 4,
-    "adults": 3,
-    "children": 1,
-    "infants": 0
-   },
-   {
     "code": "0-HMF8MKJMNA-ij0h18vfan",
     "in": "2026-12-25",
     "out": "2026-12-28",
@@ -3344,16 +3294,6 @@
   ],
   "705U": [
    {
-    "code": "0-HM5QAT9M9D-igv1ei4wj2",
-    "in": "2026-12-20",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 4,
-    "adults": 2,
-    "children": 2,
-    "infants": 0
-   },
-   {
     "code": "0-HMYWMCM5CE-igv1ei856a",
     "in": "2026-12-25",
     "out": "2027-01-01",
@@ -3535,16 +3475,6 @@
    }
   ],
   "A201": [
-   {
-    "code": "0-HM3JXNRWMM-igv1od8dpe",
-    "in": "2026-12-21",
-    "out": "2026-12-23",
-    "channel": "airbnb",
-    "guests": 4,
-    "adults": 4,
-    "children": 0,
-    "infants": 0
-   },
    {
     "code": "0-HMQB5X4555-ik9l8zibqw",
     "in": "2026-12-23",
@@ -4332,7 +4262,7 @@
   ]
  },
  "errors": [
-  "予約取得が不一致: 期間分割=427件 ページ送り=425件 採用=427件（取りこぼしを補いました）"
+  "予約取得が不一致: 期間分割=420件 ページ送り=417件 採用=420件（取りこぼしを補いました）"
  ],
  "airbnb_check": {
   "checked": true,
